@@ -1,0 +1,12 @@
+{
+  "name": "tecnoimagen-cotizador-app",
+  "version": "1.0.0",
+  "description": "Cotizador TECNOIMAGEN con frontend React/Tailwind CDN y backend REST Node.js sin dependencias externas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

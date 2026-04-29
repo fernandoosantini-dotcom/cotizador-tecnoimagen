@@ -1,0 +1,128 @@
+{
+  "settings": {
+    "ivaRate": 0.21,
+    "iibbLegend": "+ Ingresos Brutos en caso de que corresponda",
+    "tcDefault": 1420,
+    "tcUrl": "https://script.google.com/macros/s/AKfycby6oTmyIkZPjn_mVapt5zBJ-b8ADP2oPPbUidQU0U5e6_n3PqbbYhd2GTrpXQ-gt5xvqA/exec",
+    "leadWebhookUrl": "https://script.google.com/macros/s/AKfycbzVijVVJBRms2U6HnpYXTQW0dpSKb7_TlQW7vj5BWrm_CtxZfMrAd4LT0RgDgIm4TPz/exec",
+    "promoUrl": "https://info.tecnoimagen.com.ar/educacion_medicina_estetica",
+    "promoEnabled": true
+  },
+  "discountRules": {
+    "single": [
+      {
+        "min": 1,
+        "discount": 0
+      },
+      {
+        "min": 3,
+        "discount": 3
+      },
+      {
+        "min": 6,
+        "discount": 5
+      },
+      {
+        "min": 15,
+        "discount": 10
+      }
+    ],
+    "combo": [
+      {
+        "min": 1,
+        "discount": 3
+      },
+      {
+        "min": 3,
+        "discount": 5
+      },
+      {
+        "min": 6,
+        "discount": 10
+      },
+      {
+        "min": 15,
+        "discount": 17
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "profhilo",
+      "name": "PROFHILO",
+      "description": "1 Jeringa x 2ml",
+      "priceUsd": 175,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "structura",
+      "name": "STRUCTURA",
+      "description": "1 Jeringa x 2ml",
+      "priceUsd": 205,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "alidya",
+      "name": "ALIDYA",
+      "description": "5 viales x 10ml",
+      "priceUsd": 230,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "novuma",
+      "name": "NOVUMA",
+      "description": "1 Jeringa x 1,5ml",
+      "priceUsd": 130,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "calhydra",
+      "name": "CALHYDRA",
+      "description": "1 NOVUMA + 2 ml de AH",
+      "priceUsd": 210,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "aliaxin",
+      "name": "ALIAXIN",
+      "description": "2 Jeringas x 1ml",
+      "priceUsd": 155,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "aliaxin_sv",
+      "name": "ALIAXIN SV",
+      "description": "2 Jeringas x 1,1ml",
+      "priceUsd": 170.5,
+      "active": true,
+      "image": ""
+    },
+    {
+      "id": "viscoderm",
+      "name": "VISCODERM",
+      "description": "1 Jeringa x 1ml",
+      "priceUsd": 70,
+      "active": true,
+      "image": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrador",
+      "email": "admin@tecnoimagen.local",
+      "role": "admin",
+      "passwordHash": "9198fb3e130d07f5de411fdd43b05d71:2f8479319213562d48f33c64a05c254f106557f9927c9ec13125464174ff59d6f84938d492c4cf6cdfc68f4148e1863940bd6dd280a018477079b3c43e0feb9d",
+      "createdAt": "2026-04-28T00:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "leads": [],
+  "passwordResets": []
+}
